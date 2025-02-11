@@ -51,21 +51,21 @@ For icons please refer - https://devicon.dev
 ### Presentations (Sprint Reviews)
 ### Sprint 0
 1. [Watch Deliverable 0 Presentation Video](https://youtu.be/qdSIm8RtpHg) | [Click here to download mp4 file](Documents/Sprint%200/Sprint%200%20Presentation.mp4) 
-<br />1a. [View Deliverable 0 Presentation Slides as PDF](Documents/Sprint%200/Sprint%200%20Presentation.pdf)
-<br />1b. [Download Deliverable 0 Presentation Slides as PowerPoint](Documents/Sprint%200/Sprint%200%20Presentation.pptx)</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf)
+<br />1b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pptx)</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 0 Completed Tasks](Documents/Sprint%200/Sprint%200%20Tracker_Schedule.pdf)
+1. [Sprint 0 Completed Tasks](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Tracker_Schedule.pdf)
 
 ### Retrospectives
 
-1. [Watch Sprint 0 Retrospective](https://youtu.be/SeESlFNsA2k) | [Click here to download mp4 file](Documents/Sprint%200/Sprint%200%20Retrospective.mp4)
+1. [Watch Sprint 0 Retrospective](https://youtu.be/SeESlFNsA2k) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Retrospective.mp4)
    
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](Documents/Working%20Agreement/Working%20Agreement.pdf) | [Download Team Working Agreement as Word Document](Documents/Working%20Agreement/Working%20Agreement.docx)</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Working%20Agreement/Working%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Working%20Agreement/Working%20Agreement.docx)</a>
 
 
 ***
@@ -74,8 +74,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](Documents/Personas/MomPersona.png)
+[Persona 1](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Personas/MomPersona.png)
 <br/>
-[Persona 2](Documents/Personas/StudentPersona.png)
+[Persona 2](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Personas/StudentPersona.png)
 <br/> 
-[Persona 3](Documents/Personas/WorkingPersona.png)
+[Persona 3](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Personas/WorkingPersona.png)
