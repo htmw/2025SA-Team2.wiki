@@ -38,8 +38,6 @@ We will have a personalized user profile and registration. At the start we will 
           
           
           
-          
-
 
 For icons please refer - https://devicon.dev 
  
@@ -50,23 +48,39 @@ For icons please refer - https://devicon.dev
 
 ### Presentations (Sprint Reviews)
 ### Sprint 0
-1. [Watch Deliverable 0 Presentation Video](https://youtu.be/qdSIm8RtpHg) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.mp4) 
-<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf)
-<br />1b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pptx)</a>
+0a. [Watch Deliverable 0 Presentation Video](https://youtu.be/qdSIm8RtpHg) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.mp4) 
+<br />0b. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf) | [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pptx)</a>
+
+### Sprint 1
+1a. [Watch Deliverable 1 Presentation Video](https://youtu.be/bx4zcsbNzB8) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Presentation.mp4)
+<br />1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Presentation.pptx)</a>
+<br />1c. [Sprint 1 Prototype](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/-------)</a>
+<br />1d. [Watch Live App Demo Video](https://youtu.be/ps1dJ2_GMhQ) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20LiveApp%20Demo.mp4)
+<br />1e. [Sprint 1 Source Code](https://github.com/htmw/2025SA-Team2/blob/main)</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Tracker_Schedule.pdf)
+2. [Sprint 1 Burndown Chart](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%201%20Burndown%20Chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%201%20Completed%20Tasks.png)
+
+### Sprint Planning
+
+1. [Watch Sprint 1 Planning](https://youtu.be/8FWNIHLmDCk) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%201%20Planning.mp4)
 
 ### Retrospectives
 
 1. [Watch Sprint 0 Retrospective](https://youtu.be/SeESlFNsA2k) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%200%20Retrospective.mp4)
+2. [Watch Sprint 1 Retrospective](https://youtu.be/CpVW8tVstxU) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%200/Sprint%201%20Retrospective.mp4)
    
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Working%20Agreement/Working%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Working%20Agreement/Working%20Agreement.docx)</a>
 
+### Architecture Diagram
+[Conceptual Diagram](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Diagrams/ContextDiagram.jpg)
+<br />
+[Sequence Diagram](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Diagrams/SequenceDiagram.jpg)
 
 ***
 
@@ -79,3 +93,9 @@ For icons please refer - https://devicon.dev
 [Persona 2](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Personas/StudentPersona.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Personas/WorkingPersona.png)
+
+### User Stories w/ Acceptance Criteria
+[Sprint 1 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Sprint 1 User Stories w/ Acceptance Criteria as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.xslx)
+
+### Application Test Cases
+[Sprint 1 Application Test Cases as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Test%20Cases.pdf) | [Sprint 1 Application Test Cases as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Test%20Cases.xslx)
