@@ -95,7 +95,7 @@ For icons please refer - https://devicon.dev
 [Persona 3](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Personas/WorkingPersona.png)
 
 ### User Stories w/ Acceptance Criteria
-[Sprint 1 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Sprint 1 User Stories w/ Acceptance Criteria as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.xslx)
+[Sprint 1 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Sprint 1 User Stories w/ Acceptance Criteria as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.xlsx)
 
 ### Application Test Cases
-[Sprint 1 Application Test Cases as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Test%20Cases.pdf) | [Sprint 1 Application Test Cases as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Test%20Cases.xslx)
+[Sprint 1 Application Test Cases as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Test%20Cases.pdf) | [Sprint 1 Application Test Cases as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Test%20Cases.xlsx)
