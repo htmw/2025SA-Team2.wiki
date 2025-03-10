@@ -33,7 +33,7 @@ We will have a personalized user profile and registration. At the start we will 
 
 ### Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;&nbsp;&nbsp;                                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="Node.js" width="120" height="120"/>                                                                                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" width="120" height="120"/>&nbsp;&nbsp;&nbsp;&nbsp;                                                                       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="Javascript" width="120" height="120"/>                                                                                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="React" width="120" height="120" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;&nbsp;&nbsp;                                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="Node.js" width="120" height="120"/>                                                                                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" width="120" height="120"/>&nbsp;&nbsp;&nbsp;&nbsp;                                                                       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="Typescript" width="120" height="120"/>                                                                                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="React" width="120" height="120" />
           
           
           
@@ -54,7 +54,7 @@ For icons please refer - https://devicon.dev
 ### Sprint 1
 1a. [Watch Deliverable 1 Presentation Video](https://youtu.be/bx4zcsbNzB8) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Presentation.mp4)
 <br />1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Presentation.pptx)</a>
-<br />1c. [Sprint 1 Prototype](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/-------)</a>
+<br />1c. [Sprint 1 Prototype](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Prototype.png)</a>
 <br />1d. [Watch Live App Demo Video](https://youtu.be/ps1dJ2_GMhQ) | [Click here to download mp4 file](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20LiveApp%20Demo.mp4)
 <br />1e. [Sprint 1 Source Code](https://github.com/htmw/2025SA-Team2/blob/main)</a>
 
