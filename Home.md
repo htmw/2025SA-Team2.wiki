@@ -62,7 +62,7 @@ For icons please refer - https://devicon.dev
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%200%20Tracker_Schedule.pdf)
-2. [Sprint 1 Burndown Chart](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Burndown%20Chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Completed%20Tasks.png)
+2. [Sprint 1 Burndown Chart](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Burndown%20Chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20Completed%20Task.png)
 
 ### Sprint Planning
 
