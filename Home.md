@@ -77,7 +77,10 @@ For icons please refer - https://devicon.dev
 
 [Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Working%20Agreement/Working%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Working%20Agreement/Working%20Agreement.docx)</a>
 
-### Architecture Diagram
+### Diagrams
+
+[Architecture Diagram](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Diagrams/ArchitectureDiagram.jpg)
+<br />
 [Conceptual Diagram](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Diagrams/ContextDiagram.jpg)
 <br />
 [Sequence Diagram](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Diagrams/SequenceDiagram.jpg)
