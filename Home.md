@@ -150,6 +150,7 @@ For icons please refer - https://devicon.dev
 [Sprint 1 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Sprint 1 User Stories w/ Acceptance Criteria as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%201/Sprint%201%20User%20Stories%20and%20Acceptance%20Criteria.xlsx)
 <br/>
 [Sprint 2 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%202/Sprint%202%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Sprint 2 User Stories w/ Acceptance Criteria as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%202/Sprint%202%20User%20Stories%20and%20Acceptance%20Criteria.xlsx)
+<br/>
 [Sprint 3 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%203/Sprint%203%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Sprint 3 User Stories w/ Acceptance Criteria as Excel](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Sprint%203/Sprint%203%20User%20Stories%20and%20Acceptance%20Criteria.xlsx)
 
 ## Application Test Cases
