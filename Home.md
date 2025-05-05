@@ -52,17 +52,17 @@ For icons please refer - https://devicon.dev
 
 ### User Manual
 
-[View User Manual as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/User%20Manual.pdf) | [Download Technical Paper as Word](https://github.com/htmw/2025SA-Team2/blob/main/Documents/User%20Manual.docx)
+[View User Manual as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/User%20Manual.pdf) | [Download User Manual as Word](https://github.com/htmw/2025SA-Team2/blob/main/Documents/User%20Manual.docx)
 <br />
 
 ### Deployment Manual
 
-[View Technical Paper as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Deployment%20Manual.pdf) | [Download Technical Paper as Word](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Deployment%20Manual.docx)
+[View Deployment Manual as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Deployment%20Manual.pdf) | [Download Deployment Manual as Word](https://github.com/htmw/2025SA-Team2/blob/main/Documents/Deployment%20Manual.docx)
 <br />
 
 ### API Documentation
 
-[View Technical Paper as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/API%documentation.pdf) | [Download Technical Paper as Word](https://github.com/htmw/2025SA-Team2/blob/main/Documents/API%documentation.docx)
+[View API Documentation as PDF](https://github.com/htmw/2025SA-Team2/blob/main/Documents/API%20documentation.pdf) | [Download API Documentation as Word](https://github.com/htmw/2025SA-Team2/blob/main/Documents/API%20documentation.docx)
 <br />
 
 ### 8020Fit Technical Paper
